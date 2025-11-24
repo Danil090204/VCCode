@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.body {
+    background-color: DarkRed;
+    color: black;
+    font: normal 20px 'Roboto', sans-serif;
+    max-width: 800px;
+    margin: auto;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;}
+
+a:active {color: wheat;}
+
+.avatar {
+    width: 200px;
+    border-radius: 15%;
+    border-right:10px solid black;
+    border-bottom: 10px solid black;
+    box-shadow: 4px 4px 14px rgba(0, 0, 0, 0,25);
+}
+
+
+
+.info {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.info-text {
+    background-color: darksalmon;
+    margin-left: 20px;
+    color: black;
+    border-right:10px solid black;
+    border-bottom: 10px solid black;
+    border-radius: 25px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+.info-text h1 {
+    text-align: center;
+}
+
+.info p {
+    color: black;
+    padding-right: 10px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.info a {
+    text-align: center;
+    color: black;
+}
+
+.info h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+@media (max-width: 700px) {
+   .info{
+    text-align: center;
+    display: block;
+   }
+}
+
+
+
+
+.container {
+    display: flex;
+    margin: auto;
+    padding-top: 20px;
+}
+
+.bg-hobby {
+    background-color: DarkSalmon;
+    padding: 20px;
+    border-right:10px solid black;
+    border-bottom: 10px solid black;
+    border-radius: 25px;
+    margin-bottom: 15px;
+}
+
+.bg-opit {
+    background: DarkSalmon;
+    border-right:10px solid black;
+    border-bottom: 10px solid black;
+    padding: 20px;
+    border-radius: 25px;
+    margin-bottom: 15px;
+}
+
+.bg-opit th {
+    text-align: left;
+}
+
+
+.bg-svyaz {
+    background: DarkSalmon;
+    color: #111;
+    padding: 20px;
+    border-right:10px solid black;
+    border-bottom: 10px solid black;
+    border-radius: 25px;
+}
+
+
+/*
+.box-model div {
+    float: left;
+    background: #000;
+    height: 200px;
+    border: 4px solid red;
+    width: 25%;
+    box-sizing: border-box;
+}*/
+
+
+.list {
+    padding: 10 20px;
+}
+.list li {
+    color: black;
+    margin-bottom: 20px;
+}
+.table {
+    width: 100%;
+}
+
+.table td:nth-child(1),
+.table td:nth-child(2),
+.table td:nth-child(3) {
+    padding: 5px;
+    color: black;
+}
+
+.table th:nth-child(1),
+.table th:nth-child(2),
+.table th:nth-child(3) {
+    padding: 15px 0px;
+}
+
+
+.link-list {
+    color: #111;
+    list-style: none;
+    padding: 20px;
+    border: 20px;
+    margin: 20px;
+}
+
+.link-list a {
+    color: #111;
+}
+
+.link-list li {
+    border-bottom: 1 px solid black;
+}
+
+.contact {
+    border-radius: 25px;
+}
+
+.contact h2 {
+    text-align: center;
+}
+
+.form-group {
+    padding-bottom: 15px;
+}
+
+.form-group ::placeholder {
+    color: #111;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #111;
+}
+
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #111;
+  padding: 15px 0 10px;
+  outline: none;
+  color: #111;
+}
+
+.row {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.row > .form-group {
+    width: 50%;
+    margin-right: 20px;
+}
+
+.row > .form-group:last-child {
+    margin-right: 0px;
+}
+
+.btn {
+    background: black;
+    color: #fff;
+    border: 10px;
+    font-family: inherit;
+    cursor: pointer;
+    position: fixed;
+    
+    bottom: 50px;
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    right: 25%;
+    left: 75%;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: Gray;
+   
+}
+/*
+.position {
+  position: relative;
+  border: 4px solid black;
+  margin-top: 40px;
+  padding: 0px;
+  height: 300px;
+}
+
+.box {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    background: coral;
+} */
